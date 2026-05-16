@@ -84,7 +84,8 @@ def main():
         
         # Menjalankan cmatrix setelah berhasil
         clear_screen()
-        os.system('cmatrix')
+        os.system('clear')
+        print("Gagal injecting device karena HP anda terdeteksi belum di root! Perlu device tambahan seperti Linux/Windows untuk membuka akses root")
         
     else:
         print("\n\033[91m[-] Pilihan tidak valid! Program dihentikan.\033[0m")

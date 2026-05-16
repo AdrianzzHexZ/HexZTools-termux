@@ -1,0 +1,24 @@
+Paste/tempel di Termux anda
+
+
+⚠️WAJIB⚠️
+HARUS ROOT YA CUY
+IZINKAN STORAGE DENGAN CARA TEMPEL "termux-setup-storage" LALU IZINKAN
+MEMBUTUHKAN KONEKSI JARINGAN WIFI YANG KUAT KARENA HINGGA MENCAPAI 1GB
+
+
+
+
+Salin ini:
+pkg update && pkg upgrade
+apt update && apt upgrade
+pkg install git
+pkg install python
+pkg install python2
+pkg install python3
+pkg install nodejs
+git clone https://github.com/AdrianzzHexZ/HexZTools-termux
+cd HexZTools-termux
+python hexz-tools.py
+
+👑 ADRIANZZ 👑
